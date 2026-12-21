@@ -32,7 +32,7 @@ Built with Vue 3 (Composition API, `<script setup lang="ts">`), TypeScript and V
 
 - `src/lib/parser.ts`: parses the mod source (metadata, readme, settings YAML) into typed fields.
 - `src/composables/`: app state (`useModPreview`), the live editor, file drop and toasts.
-- `src/components/`: the header, start page, mod page, settings form (`SettingField` renders itself for groups and lists) and code view. Pushing to `main` deploys to GitHub Pages through `.github/workflows/deploy.yml` (in the repository settings, set **Pages > Source** to **GitHub Actions**).
+- `src/components/`: the header, start page, mod page, settings form (`SettingField` renders itself for groups and lists) and code view. Pushing to `master` deploys to GitHub Pages through `.github/workflows/deploy.yml` (in the repository settings, set **Pages > Source** to **GitHub Actions**).
 
 Unofficial tool, not affiliated with Windhawk.
 
